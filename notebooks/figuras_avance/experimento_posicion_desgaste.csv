@@ -1,0 +1,70 @@
+escenario,variable,columna_fisica,valor
+Sano,Tcs,2,25.628819514569603
+Sano,Tcs,4,25.67968948631571
+Sano,Tcs,6,25.728819952560876
+Sano,Tcs,8,25.776542174894825
+Sano,Tcs,10,25.823106938534288
+Sano,Tcs,12,25.868701319816815
+Sano,Tcs,14,25.913468603243402
+Sano,tf,1,25.24065521946799
+Sano,tf,3,25.276981851075696
+Sano,tf,5,25.31231115415215
+Sano,tf,7,25.34690781080875
+Sano,tf,9,25.380951845376764
+Sano,tf,11,25.414569547545632
+Sano,tf,13,25.44785199498969
+Sano,tf,15,25.480866435565193
+Sano,vf,1,8.998285147151229
+Sano,vf,3,8.424943066351755
+Sano,vf,5,7.937172032747991
+Sano,vf,7,7.516195113454399
+Sano,vf,9,7.148466819758388
+Sano,vf,11,6.823967233418504
+Sano,vf,13,6.535106601481901
+Sano,vf,15,6.276018983057504
+Desgaste al inicio,Tcs,2,26.033464152893313
+Desgaste al inicio,Tcs,4,25.71105454472592
+Desgaste al inicio,Tcs,6,25.760195244651193
+Desgaste al inicio,Tcs,8,25.807914788982334
+Desgaste al inicio,Tcs,10,25.854477235947098
+Desgaste al inicio,Tcs,12,25.900069575662155
+Desgaste al inicio,Tcs,14,25.944835032565315
+Desgaste al inicio,tf,1,25.24065521946799
+Desgaste al inicio,tf,3,25.30834830928552
+Desgaste al inicio,tf,5,25.343677149827617
+Desgaste al inicio,tf,7,25.378273258850474
+Desgaste al inicio,tf,9,25.412316923552115
+Desgaste al inicio,tf,11,25.445934374406566
+Desgaste al inicio,tf,13,25.47921665124638
+Desgaste al inicio,tf,15,25.512230977070036
+Desgaste al inicio,vf,1,8.998285147151229
+Desgaste al inicio,vf,3,8.424943066351755
+Desgaste al inicio,vf,5,7.937227920811315
+Desgaste al inicio,vf,7,7.516324611670913
+Desgaste al inicio,vf,9,7.1486520921446735
+Desgaste al inicio,vf,11,6.824195309340217
+Desgaste al inicio,vf,13,6.535367850505942
+Desgaste al inicio,vf,15,6.276306127720021
+Desgaste al final,Tcs,2,25.628819514569603
+Desgaste al final,Tcs,4,25.67968948631571
+Desgaste al final,Tcs,6,25.728819952560876
+Desgaste al final,Tcs,8,25.776542174894825
+Desgaste al final,Tcs,10,25.823106938534288
+Desgaste al final,Tcs,12,25.868701319816815
+Desgaste al final,Tcs,14,26.40127546622126
+Desgaste al final,tf,1,25.24065521946799
+Desgaste al final,tf,3,25.276981851075696
+Desgaste al final,tf,5,25.31231115415215
+Desgaste al final,tf,7,25.34690781080875
+Desgaste al final,tf,9,25.380951845376764
+Desgaste al final,tf,11,25.414569547545632
+Desgaste al final,tf,13,25.44785199498969
+Desgaste al final,tf,15,25.51223276469438
+Desgaste al final,vf,1,8.998285147151229
+Desgaste al final,vf,3,8.424943066351755
+Desgaste al final,vf,5,7.937172032747991
+Desgaste al final,vf,7,7.516195113454399
+Desgaste al final,vf,9,7.148466819758388
+Desgaste al final,vf,11,6.823967233418504
+Desgaste al final,vf,13,6.535106601481901
+Desgaste al final,vf,15,6.276018983057504
